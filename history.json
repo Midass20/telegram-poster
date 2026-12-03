@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/security/2026/09/muse-metas-extraordinarily-privileged-ai-assistant-has-a-serious-0-day/",
-    "title": "Muse, Meta's extraordinarily privileged AI assistant, has a serious 0-day",
-    "date": "2026-09-22T12:55:11+00:00"
-  },
-  {
     "url": "https://3dnews.ru/1148850",
     "title": "Raspberry Pi программно запретила менять память в Raspberry Pi 5 — даже на такой же объём",
     "date": "2026-09-22T13:08:50+00:00"
@@ -998,5 +993,10 @@
     "url": "https://www.ixbt.com/news/2026/12/02/vsego-50-za-umnye-casy-s-avtonomnostiu-100-dnei-vstroennym-fonarikom-gps-navigaciei-i-vodozashhitoi-predstavleny-rollme-hero-d1.html",
     "title": "Всего $50 за умные часы с автономностью 100 дней, встроенным фонариком, GPS-навигацией и водозащитой. Представлены Rollme Hero D1",
     "date": "2026-12-01T22:28:40+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/companies/aenix/articles/1115298/?utm_campaign=1115298&utm_source=habrahabr&utm_medium=rss",
+    "title": "Как я работаю с нейросетями, часть 2: дистрибутивы Kubernetes, языки программирования и управление инфораструктурой",
+    "date": "2026-12-03T01:59:37+00:00"
   }
 ]
