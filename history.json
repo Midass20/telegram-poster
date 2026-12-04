@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://3dnews.ru/1148850",
-    "title": "Raspberry Pi программно запретила менять память в Raspberry Pi 5 — даже на такой же объём",
-    "date": "2026-09-22T13:08:50+00:00"
-  },
-  {
     "url": "https://vc.ru/transport/3151970-testirovanie-wb-taxi-ot-wildberries-v-armenii?from=rss",
     "title": "Сервис WB Taxi от Wildberries начали тестировать в Армении",
     "date": "2026-09-22T15:00:05+00:00"
@@ -998,5 +993,10 @@
     "url": "https://habr.com/ru/companies/aenix/articles/1115298/?utm_campaign=1115298&utm_source=habrahabr&utm_medium=rss",
     "title": "Как я работаю с нейросетями, часть 2: дистрибутивы Kubernetes, языки программирования и управление инфораструктурой",
     "date": "2026-12-03T01:59:37+00:00"
+  },
+  {
+    "url": "https://vc.ru/crypto/3295684-bitkoin-obvalilsya-prizyv-it-kompaniy-shifrovaniyu?from=rss",
+    "title": "Биткоин за сутки обвалился на более чем 11% после призыва крупных ИТ-компаний к «скорейшему» переходу на постквантовое шифрование",
+    "date": "2026-12-04T04:06:39+00:00"
   }
 ]
