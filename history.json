@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://vc.ru/transport/3151970-testirovanie-wb-taxi-ot-wildberries-v-armenii?from=rss",
-    "title": "Сервис WB Taxi от Wildberries начали тестировать в Армении",
-    "date": "2026-09-22T15:00:05+00:00"
-  },
-  {
     "url": "https://habr.com/ru/articles/1085422/?utm_campaign=1085422&utm_source=habrahabr&utm_medium=rss",
     "title": "Отдал сайт ИИ-агентам: из 111 находок аудита 25 пошли в мусор, 4 оказались выдумкой",
     "date": "2026-09-23T04:00:05+00:00"
@@ -998,5 +993,10 @@
     "url": "https://vc.ru/crypto/3295684-bitkoin-obvalilsya-prizyv-it-kompaniy-shifrovaniyu?from=rss",
     "title": "Биткоин за сутки обвалился на более чем 11% после призыва крупных ИТ-компаний к «скорейшему» переходу на постквантовое шифрование",
     "date": "2026-12-04T04:06:39+00:00"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+    "title": "АНБ рекомендует немедленно перейти на квантово-устойчивое шифрование. Что следует знать.",
+    "date": "2026-12-04T13:52:10+00:00"
   }
 ]
