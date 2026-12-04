@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://habr.com/ru/articles/1085422/?utm_campaign=1085422&utm_source=habrahabr&utm_medium=rss",
-    "title": "Отдал сайт ИИ-агентам: из 111 находок аудита 25 пошли в мусор, 4 оказались выдумкой",
-    "date": "2026-09-23T04:00:05+00:00"
-  },
-  {
     "url": "https://3dnews.ru/1148885",
     "title": "OpenAI выпустила GPT-6 Sol и Luna — они дешевле предшественниц и делают меньше ошибок",
     "date": "2026-09-23T07:56:26+00:00"
@@ -998,5 +993,10 @@
     "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
     "title": "АНБ рекомендует немедленно перейти на квантово-устойчивое шифрование. Что следует знать.",
     "date": "2026-12-04T13:52:10+00:00"
+  },
+  {
+    "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+    "title": "AI Kids Toys Are Close to Extinction This Christmas",
+    "date": "2026-12-04T21:56:53+00:00"
   }
 ]
