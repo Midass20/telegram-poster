@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://3dnews.ru/1148946",
-    "title": "ИИ-биолаборатория Anthropic сделала первое открытие — найденную ферментную систему уже сравнивают с CRISPR",
-    "date": "2026-09-24T05:04:53+00:00"
-  },
-  {
     "url": "https://arstechnica.com/security/2026/09/microsoft-disrupts-ai-assisted-platform-that-compromised-12000/",
     "title": "Microsoft нарушает работу платформы с искусственным интеллектом, которая скомпрометировала 12 000 учетных записей",
     "date": "2026-09-24T09:56:19+00:00"
@@ -998,5 +993,10 @@
     "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
     "title": "Карл Пей говорит,\n\nчто Nothing не планирует становиться чем-то большим, чем конкурентом в сфере носимых устройств с ИИ",
     "date": "2026-12-10T06:21:22+00:00"
+  },
+  {
+    "url": "https://www.ixbt.com/news/2026/12/11/ii-agenty-naucilis-samostoiatelno-nastraivat-tri-uskoritelia-i-ulucsat-parametry-pucka.html",
+    "title": "ИИ-агенты научились самостоятельно настраивать три ускорителя и улучшать параметры пучка",
+    "date": "2026-12-10T23:15:15+00:00"
   }
 ]
