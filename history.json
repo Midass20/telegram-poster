@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/security/2026/09/microsoft-disrupts-ai-assisted-platform-that-compromised-12000/",
-    "title": "Microsoft нарушает работу платформы с искусственным интеллектом, которая скомпрометировала 12 000 учетных записей",
-    "date": "2026-09-24T09:56:19+00:00"
-  },
-  {
     "url": "https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/",
     "title": "Годовой доход Lovable превышает $ 600 МЛН, поскольку кодирование Vibe набирает обороты",
     "date": "2026-09-24T14:56:40+00:00"
@@ -998,5 +993,10 @@
     "url": "https://www.ixbt.com/news/2026/12/11/ii-agenty-naucilis-samostoiatelno-nastraivat-tri-uskoritelia-i-ulucsat-parametry-pucka.html",
     "title": "ИИ-агенты научились самостоятельно настраивать три ускорителя и улучшать параметры пучка",
     "date": "2026-12-10T23:15:15+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/articles/1100320/?utm_campaign=1100320&utm_source=habrahabr&utm_medium=rss",
+    "title": "Опыты с AI Halo — часть 2",
+    "date": "2026-12-11T19:20:07+00:00"
   }
 ]
