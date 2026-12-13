@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://www.ixbt.com/news/2026/09/24/rossiiskii-dvuxieiadernyi-risc-v-mikrokontroller-umensili-v-piat-raz.html",
-    "title": "Российский двухъядерный RISC-V-микроконтроллер уменьшили в пять раз",
-    "date": "2026-09-24T19:02:36+00:00"
-  },
-  {
     "url": "https://www.ixbt.com/news/2026/09/25/438244-xiaomi-18-pro-sravnili-s-xiaomi-17-ultra-iarkost-i-vidimost-kontenta-u-novogo-flagmana-zametno-nize.html",
     "title": "Xiaomi 18 Pro сравнили с Xiaomi 17 Ultra: яркость и видимость контента у нового флагмана заметно ниже",
     "date": "2026-09-25T08:44:21+00:00"
@@ -998,5 +993,10 @@
     "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
     "title": "Теперь для доступа к справочным статьям VMware требуется «вход с подтверждением прав».",
     "date": "2026-12-12T17:58:25+00:00"
+  },
+  {
+    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "title": "Я попробовал Nano Banana 3 от Google — и эра редактирования с помощью ИИ официально наступила",
+    "date": "2026-12-13T17:25:46+00:00"
   }
 ]
