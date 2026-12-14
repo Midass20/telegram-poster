@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://www.ixbt.com/news/2026/09/25/438244-xiaomi-18-pro-sravnili-s-xiaomi-17-ultra-iarkost-i-vidimost-kontenta-u-novogo-flagmana-zametno-nize.html",
-    "title": "Xiaomi 18 Pro сравнили с Xiaomi 17 Ultra: яркость и видимость контента у нового флагмана заметно ниже",
-    "date": "2026-09-25T08:44:21+00:00"
-  },
-  {
     "url": "https://techcrunch.com/2026/09/25/last-24-hours-to-save-up-to-200-on-techcrunch-disrupt-2026-reason-5-5-to-attend/",
     "title": "Последние 24 часа, чтобы сэкономить до $ 200 на TechCrunch Disrupt 2026. Причина 5/5 для участия: Уходите дальше.",
     "date": "2026-09-25T14:11:58+00:00"
@@ -998,5 +993,10 @@
     "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
     "title": "Я попробовал Nano Banana 3 от Google — и эра редактирования с помощью ИИ официально наступила",
     "date": "2026-12-13T17:25:46+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/articles/1119660/?utm_campaign=1119660&utm_source=habrahabr&utm_medium=rss",
+    "title": "Автоматизируем камералку инженера-строителя: генератор ведомости дефектов по фото на Vanilla JS + Vision API",
+    "date": "2026-12-14T07:07:51+00:00"
   }
 ]
