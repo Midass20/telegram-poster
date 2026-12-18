@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/information-technology/2026/09/it-mistake-erases-11-years-of-viewing-history-for-hospitals-maternity-records/",
-    "title": "ИТ-ошибка стирает 11-летнюю историю просмотра записей о беременности и родах в больницах",
-    "date": "2026-09-27T18:40:33+00:00"
-  },
-  {
     "url": "https://www.ixbt.com/news/2026/09/28/438831-predstavlen-vnesnii-obieektiv-honor-razmerom-v-pomadu.html",
     "title": "Представлен внешний объектив Honor размером c помаду",
     "date": "2026-09-28T09:39:00+00:00"
@@ -998,5 +993,10 @@
     "url": "https://habr.com/ru/articles/1121834/?utm_campaign=1121834&utm_source=habrahabr&utm_medium=rss",
     "title": "Paradox предупредила сотрудников о последствиях отказа от использования ИИ",
     "date": "2026-12-18T09:24:56+00:00"
+  },
+  {
+    "url": "https://www.ixbt.com/news/2026/12/18/micron-vlozit-25-mlrd-v-upakovku-pamiati-hbm-dlia-ii-uskoritelei-proizvodstvo-nacnetsia-v-2031-godu.html",
+    "title": "Micron вложит $25 млрд в упаковку памяти HBM для ИИ-ускорителей — производство начнётся в 2031 году",
+    "date": "2026-12-18T15:53:46+00:00"
   }
 ]
