@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/09/29/instinct-founder-said-more-than-50-of-transactions-on-the-platform-are-travel-related/",
-    "title": "Основатель Instinct сказал, что более 50% транзакций на платформе связаны с путешествиями",
-    "date": "2026-09-29T16:09:10+00:00"
-  },
-  {
     "url": "https://www.wired.com/story/openai-sued-over-the-hugging-face-hack/",
     "title": "На OpenAI подали в суд из-за взлома обнимающегося лица",
     "date": "2026-09-29T20:56:08+00:00"
@@ -998,5 +993,10 @@
     "url": "https://3dnews.ru/1152858",
     "title": "Anthropic запретит Claude помогать в создании новых ИИ-моделей — но для себя сделает исключение",
     "date": "2026-12-19T14:56:33+00:00"
+  },
+  {
+    "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+    "title": "Знаменитости — не самая большая проблема в утечке данных пограничного контроля",
+    "date": "2026-12-19T19:04:04+00:00"
   }
 ]
