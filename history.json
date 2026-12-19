@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://habr.com/ru/articles/1087966/?utm_campaign=1087966&utm_source=habrahabr&utm_medium=rss",
-    "title": "Сделал себе тренера на Claude Code и выложил его в open source",
-    "date": "2026-09-29T09:43:31+00:00"
-  },
-  {
     "url": "https://techcrunch.com/2026/09/29/instinct-founder-said-more-than-50-of-transactions-on-the-platform-are-travel-related/",
     "title": "Основатель Instinct сказал, что более 50% транзакций на платформе связаны с путешествиями",
     "date": "2026-09-29T16:09:10+00:00"
@@ -998,5 +993,10 @@
     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "title": "Звезда a16z Мартин Касадо о том, почему нам не стоит бояться апокалипсиса, связанного с безопасностью ИИ",
     "date": "2026-12-19T09:02:50+00:00"
+  },
+  {
+    "url": "https://3dnews.ru/1152858",
+    "title": "Anthropic запретит Claude помогать в создании новых ИИ-моделей — но для себя сделает исключение",
+    "date": "2026-12-19T14:56:33+00:00"
   }
 ]
