@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://www.ixbt.com/news/2026/09/30/439300-bez-mfc-i-banka-ucetnuiu-zapis-na-gosuslugax-mozno-budet-podtverdit-u-operatora.html",
-    "title": "Без МФЦ и банка: учётную запись на «Госуслугах» можно будет подтвердить у оператора",
-    "date": "2026-09-30T09:35:54+00:00"
-  },
-  {
     "url": "https://arstechnica.com/security/2026/09/cloudflare-plans-to-issue-quantum-safe-tls-certificates/",
     "title": "Cloudflare планирует выдавать квантово-безопасные TLS-сертификаты",
     "date": "2026-09-30T16:06:26+00:00"
@@ -998,5 +993,10 @@
     "url": "https://habr.com/ru/articles/1122248/?utm_campaign=1122248&utm_source=habrahabr&utm_medium=rss",
     "title": "[Перевод] ИИ разрабатывает собственный язык; но представляет ли «нейралез» угрозу для человечества?",
     "date": "2026-12-20T09:14:23+00:00"
+  },
+  {
+    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+    "title": "Телеканал PBS извлек «важные уроки» после потери доступа к 50 ТБ данных",
+    "date": "2026-12-20T15:21:31+00:00"
   }
 ]
