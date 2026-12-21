@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://habr.com/ru/articles/1089040/?utm_campaign=1089040&utm_source=habrahabr&utm_medium=rss",
-    "title": "Купил мини‑ПК с приставкой «AI» ради локальной LLM. Что может NPU на самом деле",
-    "date": "2026-10-01T10:01:23+00:00"
-  },
-  {
     "url": "https://www.ixbt.com/news/2026/10/01/439564-sony-neozidanno-zametno-ulucsila-ps5-dlia-geimerov-kompaniia-vypustila-dlia-bazovoi-pristavki-ii-apskeiler-qssr.html",
     "title": "Sony неожиданно заметно улучшила PS5 для геймеров. Компания выпустила для базовой приставки ИИ-апскейлер QSSR",
     "date": "2026-10-01T16:59:59+00:00"
@@ -998,5 +993,10 @@
     "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "title": "В Индии приложения для астрологии обогнали приложения для знакомств благодаря ИИ",
     "date": "2026-12-21T10:23:20+00:00"
+  },
+  {
+    "url": "https://www.ixbt.com/news/2026/12/21/anthropic-vypustila-claude-opus-56-i-sonnet-56-modeli-stali-lucse-v-programmirovanii-i-rabote-s-grafikoi.html",
+    "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6: модели стали лучше в программировании и работе с графикой",
+    "date": "2026-12-21T19:53:09+00:00"
   }
 ]
