@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://vc.ru/transport/3170264-bmw-sokrashchaet-upravlencheskie-dolzhnosti-vnedryaya-ii?from=rss",
-    "title": "BMW планирует сократить 20% управленческих должностей, внедрив ИИ в разработку, закупки, маркетинг и другие сферы",
-    "date": "2026-10-01T21:46:33+00:00"
-  },
-  {
     "url": "https://vc.ru/money/3171030-sanktsii-ssha-protiv-platezhnoy-sistemy-a7?from=rss",
     "title": "США ввели санкции против российской платёжной системы А7 — предлогом для этого стали обвинения в обходе санкций против Ирана",
     "date": "2026-10-02T09:39:34+00:00"
@@ -998,5 +993,10 @@
     "url": "https://www.ixbt.com/news/2026/12/22/neiroseti-aktivno-zabiraiut-rabocie-mesta-v-2026-godu-iz-za-ii-uvolili-bolee-108-tysiac-aitisnikov-dve-treti-vsex-sokrashhenii-v-otrasli.html",
     "title": "Нейросети активно забирают рабочие места: в 2026 году из-за ИИ уволили более 108 тысяч айтишников — две трети всех сокращений в отрасли",
     "date": "2026-12-22T10:00:36+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/articles/1123742/?utm_campaign=1123742&utm_source=habrahabr&utm_medium=rss",
+    "title": "502 — это не отказ",
+    "date": "2026-12-22T17:29:48+00:00"
   }
 ]
