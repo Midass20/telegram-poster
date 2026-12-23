@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://habr.com/ru/companies/gigapisar/articles/1089818/?utm_campaign=1089818&utm_source=habrahabr&utm_medium=rss",
-    "title": "Если у вас Android, жизнь стала чуточку легче",
-    "date": "2026-10-02T20:39:22+00:00"
-  },
-  {
     "url": "https://www.ixbt.com/news/2026/10/03/439931-vylety-perezagruzki-otkliuceniia-i-peregrev-polzovateli-zaluiutsia-na-honor-magic-9-pro-max-i-xiaomi-18-pro-problemy-sviazyvaiut-so-snapdragon-8-elite-extreme-gen-6.html",
     "title": "Вылеты, перезагрузки, отключения и перегрев. Пользователи жалуются на Honor Magic 9 Pro Max и Xiaomi 18 Pro — проблемы связывают со Snapdragon 8 Elite Extreme Gen 6",
     "date": "2026-10-03T09:03:46+00:00"
@@ -998,5 +993,10 @@
     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
     "title": "Кулон с ИИ Friend теперь выполняет поручения — за колоссальные 999 долларов в месяц",
     "date": "2026-12-23T09:48:47+00:00"
+  },
+  {
+    "url": "https://vc.ru/future/3347246-issledovatelskiy-tsentr-the-loop-obucheniye-robotov-ot-figure?from=rss",
+    "title": "Разработчик роботов Figure запустил исследовательский центр The Loop, в котором 400 человекоподобных роботов круглосуточно моют посуду — и учатся на ошибках друг друга",
+    "date": "2026-12-23T17:11:14+00:00"
   }
 ]
