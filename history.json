@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/security/2026/10/apple-changes-full-disk-access-permissions-to-curb-abuse-from-ai-agents/",
-    "title": "Apple изменяет разрешения на доступ к полному диску, чтобы пресечь злоупотребления со стороны ИИ-агентов",
-    "date": "2026-10-03T14:17:22+00:00"
-  },
-  {
     "url": "https://vc.ru/transport/3173559-tseny-na-avtomobili-posle-indeksatsii-utilsbora?from=rss",
     "title": "Покупатели дорогих моделей не испугаются: что будет с ценами на автомобили после индексации утильсбора — подсчёт Autonews",
     "date": "2026-10-03T18:04:06+00:00"
@@ -998,5 +993,10 @@
     "url": "https://vc.ru/services/3348539-fas-zaprosila-u-bilayna-obyasnenie-povysheniya-tarifov?from=rss",
     "title": "ФАС потребовала от «Билайна» объяснить повышение тарифов",
     "date": "2026-12-23T22:00:18+00:00"
+  },
+  {
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "title": "Бывший студент обманул меня ради статьи в New York Times об искусственном интеллекте. Он не понял сути",
+    "date": "2026-12-24T10:06:37+00:00"
   }
 ]
