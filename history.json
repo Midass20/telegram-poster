@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://vc.ru/transport/3173559-tseny-na-avtomobili-posle-indeksatsii-utilsbora?from=rss",
-    "title": "Покупатели дорогих моделей не испугаются: что будет с ценами на автомобили после индексации утильсбора — подсчёт Autonews",
-    "date": "2026-10-03T18:04:06+00:00"
-  },
-  {
     "url": "https://vc.ru/hr/3173801-spacex-i-trebovaniya-k-sotrudnikam?from=rss",
     "title": "В поисках того, кто пашет и может оказаться умнее нанимающего менеджера: каких сотрудников ищет SpaceX",
     "date": "2026-10-04T09:37:54+00:00"
@@ -998,5 +993,10 @@
     "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
     "title": "Бывший студент обманул меня ради статьи в New York Times об искусственном интеллекте. Он не понял сути",
     "date": "2026-12-24T10:06:37+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/articles/1124860/?utm_campaign=1124860&utm_source=habrahabr&utm_medium=rss",
+    "title": "Разработчики представили смартфон Violet Phone, приложения для которого надо навайбкодить самостоятельно",
+    "date": "2026-12-24T17:13:23+00:00"
   }
 ]
