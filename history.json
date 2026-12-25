@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://habr.com/ru/articles/1090196/?utm_campaign=1090196&utm_source=habrahabr&utm_medium=rss",
-    "title": "[Перевод] Interpretable Context Methodology (Методология интерпретируемого контекста): структура директорий как архитектура агента",
-    "date": "2026-10-04T18:36:35+00:00"
-  },
-  {
     "url": "https://www.ixbt.com/news/2026/10/05/messendzer-max-otkryl-reklamu-v-kanalax-dlia-avtorov-i-predprinimatelei.html",
     "title": "Мессенджер Max открыл рекламу в каналах для авторов и предпринимателей",
     "date": "2026-10-05T10:18:16+00:00"
@@ -998,5 +993,10 @@
     "url": "https://3dnews.ru/1153103/razrabotchiki-heroes-of-might-magic-olden-era-raskrili-statistiku-igrokov-za-2026-god-predpochteniya-i-dostigeniya-soobshchestva",
     "title": "Разработчики Heroes of Might & Magic: Olden Era раскрыли статистику игроков за 2026 год — предпочтения и достижения сообщества",
     "date": "2026-12-25T10:16:10+00:00"
+  },
+  {
+    "url": "https://www.ixbt.com/news/2026/12/25/oficialno-samsung-vykliucil-5g-na-svoix-smartfonax-v-rossii.html",
+    "title": "Официально: Samsung выключил 5G на своих смартфонах в России",
+    "date": "2026-12-25T17:16:54+00:00"
   }
 ]
