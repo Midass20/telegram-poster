@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://www.wired.com/story/mistral-new-model-le-chonk-open-source-china-us-frontier/",
-    "title": "Mistral заявляет, что его новая модель ИИ «Le Chonk» - лучшее предложение с открытым грузом за пределами Китая",
-    "date": "2026-10-06T16:45:23+00:00"
-  },
-  {
     "url": "https://techcrunch.com/2026/10/06/how-ai-decision-models-could-change-content-moderation/",
     "title": "Как модели принятия решений ИИ могут изменить модерацию контента",
     "date": "2026-10-06T21:16:56+00:00"
@@ -998,5 +993,10 @@
     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
     "title": "Функции Gemini AI Gems от Google становятся навыками — и они доступны для всех бесплатно",
     "date": "2026-12-26T15:55:33+00:00"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+    "title": "Критическая уязвимость Windows массово эксплуатируется хакерами",
+    "date": "2026-12-26T20:04:00+00:00"
   }
 ]
