@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://www.wired.com/story/7-year-old-tv-now-100-dollars-more-expensive-thank-ai/",
-    "title": "Телевизору Nvidia Shield исполнилось 7 лет. Мы только что подняли цену на $ 100",
-    "date": "2026-10-06T10:06:50+00:00"
-  },
-  {
     "url": "https://www.wired.com/story/mistral-new-model-le-chonk-open-source-china-us-frontier/",
     "title": "Mistral заявляет, что его новая модель ИИ «Le Chonk» - лучшее предложение с открытым грузом за пределами Китая",
     "date": "2026-10-06T16:45:23+00:00"
@@ -998,5 +993,10 @@
     "url": "https://3dnews.ru/1153133/windows-11-perestanet-tormozit-bistrie-ssd-sistema-poluchit-nativnuyu-poddergku-nvme",
     "title": "Windows 11 перестанет тормозить быстрые SSD — система получит нативную поддержку NVMe",
     "date": "2026-12-26T09:43:52+00:00"
+  },
+  {
+    "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "title": "Функции Gemini AI Gems от Google становятся навыками — и они доступны для всех бесплатно",
+    "date": "2026-12-26T15:55:33+00:00"
   }
 ]
