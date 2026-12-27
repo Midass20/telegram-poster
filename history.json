@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/10/06/how-ai-decision-models-could-change-content-moderation/",
-    "title": "Как модели принятия решений ИИ могут изменить модерацию контента",
-    "date": "2026-10-06T21:16:56+00:00"
-  },
-  {
     "url": "https://techcrunch.com/2026/10/06/ex-ramp-engineers-raise-20m-for-platform-melius-after-scrapping-their-first-product/",
     "title": "Бывшие инженеры Ramp собрали $ 20 МЛН для платформы Melius после утилизации своего первого продукта",
     "date": "2026-10-07T10:08:46+00:00"
@@ -998,5 +993,10 @@
     "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
     "title": "Критическая уязвимость Windows массово эксплуатируется хакерами",
     "date": "2026-12-26T20:04:00+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/articles/1125616/?utm_campaign=1125616&utm_source=habrahabr&utm_medium=rss",
+    "title": "Как я превратил Codex в агента для расследования дефектов в банке",
+    "date": "2026-12-27T10:03:33+00:00"
   }
 ]
