@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://3dnews.ru/1149627",
-    "title": "Jaguar сделала электромобиль с длинным капотом — Type 01 получил три мотора на 1030 л. с. и камеру вместо заднего стекла",
-    "date": "2026-10-08T10:25:15+00:00"
-  },
-  {
     "url": "https://3dnews.ru/1149662",
     "title": "Google представила ИИ-сотрудника — Gemini agent сможет самостоятельно выполнять задачи от начала до конца",
     "date": "2026-10-08T17:29:22+00:00"
@@ -998,5 +993,10 @@
     "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
     "title": "Клиент Backblaze обнаружил отслеживающий пиксель, который отправлял имена файлов пользователей в LinkedIn",
     "date": "2026-12-28T11:11:37+00:00"
+  },
+  {
+    "url": "https://www.ixbt.com/news/2026/12/28/smartfon-s-apparatnymi-vykliucateliami-kamery-mikrofona-i-modema-predstavlen-neobycnyi-furi-labs-flx1x-on-rabotaet-na-linux.html",
+    "title": "Смартфон с аппаратными выключателями камеры, микрофона и модема. Представлен необычный Furi Labs FLX1X, он работает на Linux",
+    "date": "2026-12-28T21:36:48+00:00"
   }
 ]
