@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://vc.ru/services/3183669-yandeks-pozharnyj-incident-v-data-tsentre?from=rss",
-    "title": "«Масштаб ущерба ещё оценивается»: «Яндекс» пока не подтвердил возможность восстановления дата-центра после атаки",
-    "date": "2026-10-08T22:29:50+00:00"
-  },
-  {
     "url": "https://vc.ru/services/3184679-yandeks-data-tsentr-kaluga-ataka-bespilotnikov?from=rss",
     "title": "«Яндекс» рассказал, что после атаки беспилотников пострадала часть инфраструктуры его дата-центра в Калуге",
     "date": "2026-10-09T10:23:43+00:00"
@@ -998,5 +993,10 @@
     "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
     "title": "Худшие взломы 2026 года",
     "date": "2026-12-29T10:45:13+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/articles/1126800/?utm_campaign=1126800&utm_source=habrahabr&utm_medium=rss",
+    "title": "Итоги года: гонка ИИ ускорилась в 3,5 раза",
+    "date": "2026-12-29T18:19:26+00:00"
   }
 ]
