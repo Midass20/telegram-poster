@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://3dnews.ru/1149662",
-    "title": "Google представила ИИ-сотрудника — Gemini agent сможет самостоятельно выполнять задачи от начала до конца",
-    "date": "2026-10-08T17:29:22+00:00"
-  },
-  {
     "url": "https://vc.ru/services/3183669-yandeks-pozharnyj-incident-v-data-tsentre?from=rss",
     "title": "«Масштаб ущерба ещё оценивается»: «Яндекс» пока не подтвердил возможность восстановления дата-центра после атаки",
     "date": "2026-10-08T22:29:50+00:00"
@@ -998,5 +993,10 @@
     "url": "https://www.ixbt.com/news/2026/12/28/smartfon-s-apparatnymi-vykliucateliami-kamery-mikrofona-i-modema-predstavlen-neobycnyi-furi-labs-flx1x-on-rabotaet-na-linux.html",
     "title": "Смартфон с аппаратными выключателями камеры, микрофона и модема. Представлен необычный Furi Labs FLX1X, он работает на Linux",
     "date": "2026-12-28T21:36:48+00:00"
+  },
+  {
+    "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "title": "Худшие взломы 2026 года",
+    "date": "2026-12-29T10:45:13+00:00"
   }
 ]
