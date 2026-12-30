@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://vc.ru/services/3184679-yandeks-data-tsentr-kaluga-ataka-bespilotnikov?from=rss",
-    "title": "«Яндекс» рассказал, что после атаки беспилотников пострадала часть инфраструктуры его дата-центра в Калуге",
-    "date": "2026-10-09T10:23:43+00:00"
-  },
-  {
     "url": "https://habr.com/ru/articles/1092578/?utm_campaign=1092578&utm_source=habrahabr&utm_medium=rss",
     "title": "Синтез речи на длинной дистанции: роман на 1 ч 58 мин против 14 проверочных фраз",
     "date": "2026-10-09T17:06:47+00:00"
@@ -998,5 +993,10 @@
     "url": "https://habr.com/ru/articles/1126800/?utm_campaign=1126800&utm_source=habrahabr&utm_medium=rss",
     "title": "Итоги года: гонка ИИ ускорилась в 3,5 раза",
     "date": "2026-12-29T18:19:26+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/articles/1127006/?utm_campaign=1127006&utm_source=habrahabr&utm_medium=rss",
+    "title": "Как я запустил Qwen4 Uncensored на NVIDIA Blackwell в Google Colab и подключил её к своему ИИ-агенту",
+    "date": "2026-12-30T10:33:46+00:00"
   }
 ]
