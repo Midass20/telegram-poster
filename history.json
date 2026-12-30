@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://habr.com/ru/articles/1092578/?utm_campaign=1092578&utm_source=habrahabr&utm_medium=rss",
-    "title": "Синтез речи на длинной дистанции: роман на 1 ч 58 мин против 14 проверочных фраз",
-    "date": "2026-10-09T17:06:47+00:00"
-  },
-  {
     "url": "https://www.wired.com/story/book-publishers-are-quietly-using-more-ai-staff-are-revolting/",
     "title": "Книгоиздатели спокойно используют больше ИИ. Персонал бунтует",
     "date": "2026-10-09T21:39:14+00:00"
@@ -998,5 +993,10 @@
     "url": "https://habr.com/ru/articles/1127006/?utm_campaign=1127006&utm_source=habrahabr&utm_medium=rss",
     "title": "Как я запустил Qwen4 Uncensored на NVIDIA Blackwell в Google Colab и подключил её к своему ИИ-агенту",
     "date": "2026-12-30T10:33:46+00:00"
+  },
+  {
+    "url": "https://www.ixbt.com/news/2026/12/30/iandeks-stroit-krupneisii-v-rossii-data-centr-ego-moshhnost-sostavit-110-mvt.html",
+    "title": "«Яндекс» строит крупнейший в России дата-центр — его мощность составит 110 МВт",
+    "date": "2026-12-30T18:05:20+00:00"
   }
 ]
