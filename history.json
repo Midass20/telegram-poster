@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://www.wired.com/story/book-publishers-are-quietly-using-more-ai-staff-are-revolting/",
-    "title": "Книгоиздатели спокойно используют больше ИИ. Персонал бунтует",
-    "date": "2026-10-09T21:39:14+00:00"
-  },
-  {
     "url": "https://arstechnica.com/information-technology/2026/10/pc-shipments-fall-20-1-percent-in-sharpest-decline-since-q1-2023/",
     "title": "Поставки ПК упали на 20,1 процента в «самом резком снижении» с 1 квартала 2023 года",
     "date": "2026-10-10T09:43:36+00:00"
@@ -998,5 +993,10 @@
     "url": "https://www.ixbt.com/news/2026/12/30/iandeks-stroit-krupneisii-v-rossii-data-centr-ego-moshhnost-sostavit-110-mvt.html",
     "title": "«Яндекс» строит крупнейший в России дата-центр — его мощность составит 110 МВт",
     "date": "2026-12-30T18:05:20+00:00"
+  },
+  {
+    "url": "https://3dnews.ru/1153302/u-geforce-gtx-1650-toge-nauchilis-razblokirovat-yadra-cuda-u-vseh-poraznomu-no-vsegda-s-uskoreniem",
+    "title": "У GeForce GTX 1650 тоже научились разблокировать ядра CUDA — у всех по-разному, но всегда с ускорением",
+    "date": "2026-12-31T10:35:14+00:00"
   }
 ]
