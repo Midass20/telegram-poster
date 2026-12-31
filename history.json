@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/information-technology/2026/10/pc-shipments-fall-20-1-percent-in-sharpest-decline-since-q1-2023/",
-    "title": "Поставки ПК упали на 20,1 процента в «самом резком снижении» с 1 квартала 2023 года",
-    "date": "2026-10-10T09:43:36+00:00"
-  },
-  {
     "url": "https://3dnews.ru/1149745",
     "title": "Стартап из 14 человек подтолкнул Цукерберга к запуску Muse, несмотря на проблемы с безопасностью",
     "date": "2026-10-10T15:34:52+00:00"
@@ -998,5 +993,10 @@
     "url": "https://3dnews.ru/1153302/u-geforce-gtx-1650-toge-nauchilis-razblokirovat-yadra-cuda-u-vseh-poraznomu-no-vsegda-s-uskoreniem",
     "title": "У GeForce GTX 1650 тоже научились разблокировать ядра CUDA — у всех по-разному, но всегда с ускорением",
     "date": "2026-12-31T10:35:14+00:00"
+  },
+  {
+    "url": "https://www.ixbt.com/news/2026/12/31/v-rossii-ispytali-krupneisii-tverdotoplivnyi-raketnyi-dvigatel-sozdannyi-castnoi-kompaniei.html",
+    "title": "В России испытали крупнейший твердотопливный ракетный двигатель, созданный частной компанией",
+    "date": "2026-12-31T18:14:26+00:00"
   }
 ]
