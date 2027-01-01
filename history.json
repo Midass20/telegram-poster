@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://www.ixbt.com/news/2026/10/10/v-2026-godu-rossiiane-kupili-bolse-100-tysiac-avto-toyota-samye-populiarnye-modeli-toyota-rav4-toyota-corolla-i-tyoyota-yaris.html",
-    "title": "В 2026 году россияне купили больше 100 тысяч авто Toyota, самые популярные модели — Toyota RAV4, Toyota Corolla и Toyota Yaris",
-    "date": "2026-10-10T19:32:47+00:00"
-  },
-  {
     "url": "https://arstechnica.com/security/2026/10/hackers-obtain-counterfeit-tls-certificates-for-google-and-other-large-services/",
     "title": "Хакеры получают поддельные TLS-сертификаты для Google и других крупных сервисов",
     "date": "2026-10-11T09:54:26+00:00"
@@ -998,5 +993,10 @@
     "url": "https://habr.com/ru/articles/1127378/?utm_campaign=1127378&utm_source=habrahabr&utm_medium=rss",
     "title": "Модульная архитектура, за которой следит агент",
     "date": "2027-01-01T10:54:25+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/articles/1127480/?utm_campaign=1127480&utm_source=habrahabr&utm_medium=rss",
+    "title": "С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI",
+    "date": "2027-01-01T18:48:49+00:00"
   }
 ]
