@@ -1,10 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/security/2026/10/hackers-obtain-counterfeit-tls-certificates-for-google-and-other-large-services/",
-    "title": "Хакеры получают поддельные TLS-сертификаты для Google и других крупных сервисов",
-    "date": "2026-10-11T09:54:26+00:00"
-  },
-  {
     "url": "https://techcrunch.com/2026/10/11/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet/",
     "title": "Эти руководители считают, что голосовой ИИ еще не достиг своего момента ChatGPT",
     "date": "2026-10-11T16:16:09+00:00"
@@ -998,5 +993,10 @@
     "url": "https://habr.com/ru/articles/1127480/?utm_campaign=1127480&utm_source=habrahabr&utm_medium=rss",
     "title": "С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI",
     "date": "2027-01-01T18:48:49+00:00"
+  },
+  {
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "title": "Как вернуть контроль над лентой, если вы не собираетесь отказываться от социальных сетей",
+    "date": "2027-01-02T10:09:53+00:00"
   }
 ]
